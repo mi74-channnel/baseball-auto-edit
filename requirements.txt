@@ -1,0 +1,11 @@
+streamlit
+anthropic
+python-dotenv
+requests
+pillow
+openai-whisper
+moviepy
+mecab-python3
+unidic-lite
+yt-dlp
+serpapi
